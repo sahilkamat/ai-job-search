@@ -166,7 +166,7 @@ If a command still uses `pdftotext -layout`, it must pass `-enc UTF-8` as well. 
 ## 2. Fork and clone
 
 ```bash
-gh repo fork ai-job-search-dev/ai-job-search --clone
+gh repo fork sahilkamat/ai-job-search --clone
 cd ai-job-search
 gh repo set-default <your-github-username>/ai-job-search
 ```

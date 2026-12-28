@@ -46,7 +46,9 @@ This is my customised version of [ai-job-search](https://github.com/ai-job-searc
 | [`careers-search`](.agents/skills/careers-search/SKILL.md) | Searches 20 banks, asset managers and trading firms on their own careers sites |
 | [`one-page-navy`](templates/cv/one-page-navy/TEMPLATE.md) | An optional one-page CV template for LuaLaTeX |
 
-Everything below is the original README, written by Mads in the first person.
+**Timeline:** I have been customising this for my own job search since November 2026. The careers search and CV template date from November, referral outreach from early December, and the interview, follow-up and cold email commands from late December, when I published this version.
+
+Everything below is the original README, written by Mads in the first person. Only the clone command has changed, so that it downloads this version.
 
 > [!NOTE]
 > This is an independent open-source project and is not affiliated with, endorsed by, sponsored by, or maintained by Anthropic. Anthropic and Claude Code are referenced only to describe the toolchain this workflow uses.
@@ -116,7 +118,7 @@ The framework encodes career guidance best practices, including structured evalu
 **For your own job search**, start from a private copy:
 
 ```bash
-gh repo clone ai-job-search-dev/ai-job-search
+gh repo clone sahilkamat/ai-job-search
 cd ai-job-search
 git remote rename origin upstream
 gh repo create ai-job-search --private --source=. --remote=origin --push
