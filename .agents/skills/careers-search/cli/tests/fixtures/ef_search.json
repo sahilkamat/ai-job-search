@@ -1,0 +1,574 @@
+{
+ "domain": "hsbc.com",
+ "user": "",
+ "isWillingToRelocate": false,
+ "isUserAuthenticated": false,
+ "isUserETXCandidate": false,
+ "isDomainETX": false,
+ "isDomainVeteran": false,
+ "signUpConfig": {},
+ "getHelpButton": {},
+ "isCareerPlannerEnabled": false,
+ "enableRememberMeOption": true,
+ "isMyApplicationsEnabled": false,
+ "showVeteranEmployerSignUp": false,
+ "enableUserPreferenceSelection": false,
+ "isUserPreferenceApplied": false,
+ "candidate": {
+  "enc_id": 0,
+  "fullname": "",
+  "firstname": "",
+  "lastname": "",
+  "skills": [],
+  "email": "",
+  "phone": "",
+  "location": "",
+  "location_detail": {},
+  "filename": null,
+  "starred_positions": [],
+  "resumeUrl": "",
+  "onboardingCompleted": false,
+  "isUserInPcsIjp": false,
+  "linkedinUrl": ""
+ },
+ "branding": {
+  "job_insights_display": {
+   "hide_previous_hires": true
+  },
+  "enableTalentNetwork": 1,
+  "customNavbarItems": [
+   {
+    "label": "Explore Careers",
+    "path": "https://www.hsbc.com/careers",
+    "openInNewTab": true
+   },
+   {
+    "label": "Candidate Login",
+    "path": "https://career2.successfactors.eu/career?career_company=hsbcholdin&lang=en_GB&company=hsbcholdin&site=&loginFlowRequired=true&_s.crb=ijSHA3vAmk0J%2b965CUVbeBw2MM7FEpt3Xjm87l2h5cw%3d",
+    "openInNewTab": true
+   },
+   {
+    "label": "Contact Us",
+    "path": "https://www.hsbc.com/careers/careers-contacts",
+    "openInNewTab": true
+   },
+   {
+    "label": "Feedback",
+    "path": "https://hsbc.eightfold.ai/survey/939PEoL3Lj/candidate_experience_survey?domain=hsbc.com",
+    "openInNewTab": true
+   },
+   {
+    "label": "FAQs",
+    "path": "https://www.hsbc.com/careers/uk-careers-faqs",
+    "openInNewTab": true
+   }
+  ],
+  "customContent": {
+   "positionSections": [
+    {
+     "body": "<div class=\"container-fluid\" style=\"max-width:970px;\">\n<div class=\"col-sm-6\"><img src=\"https://static.vscdn.net/images/careers/demo/hsbc/1727794778::woman_waiting_airport.jpg\" alt=\"Woman waiting airport\" style=\"width: 100%;max-width: 100%;border-style: solid;border-width: 0px 4px 0px 0px;border-color: #E60000;\"></div>\n<div class=\"col-sm-6\"><h2 style=\"color: #333333;\nfont-family: Sans-serif !important;font-size: 28px !important;font-weight: 800;text-transform: none;line-height: 42.29px;\">Join our talent network!</h2><p>We\u2019re always looking for people with purpose and ambition who can help us build the bank for the future. We encourage you to sign up to our talent network so that we can update you about job opportunities, careers events and HSBC news in your areas of interest.<br><br><a href=\"https://portal.careers.hsbc.com/careers/join?domain=hsbc.com\" target=\"_blank\"style=\"color: #e60000 !important;\">Join our network</a></p></div></div>"
+    }
+   ]
+  },
+  "custom_html": {
+   "footer": "<style>\n .footer__social__item__icon:hover {\n    filter: brightness(10);\n}\na,a:hover,a:focus,a:active { \ntext-decoration: none; color: inherit}\na {\n-webkit-transition: all .25s ease-in-out;transition: all .25s ease-in-out}\n.hsbcfooter-post {\nbackground: #fff !important; padding: 20px 0; }\n.hsbcfooter-post .inner-left,.hsbcfooter-post .inner-right {\npadding: 20px 0}\n.hsbcfooter-post ul { \nlist-style: none; padding-left: 0; margin: 0 -20px;}\n.hsbcfooter-post ul li { \ndisplay: inline-block;margin: 0 20px}\n.hsbcfooter-post a {\ncolor:#000}\n.hsbcfooter-post a:hover {\ncolor:#000}\n.hsbcfooter-post p {\ncolor: #000}\n.footer a {\n    font-weight: 300;}\n@media (max-width: 768px)\n.hsbcfooter-post p { display: inline-block } \n.hsbcfooter-post p + p { padding-left: 50px }}\n@media (max-width:991px) {\n.hsbcfooter-post { text-align: center;}}\n</style>\n<footer style=\"background:#333 !important;\">\n<div class=\"hsbcfooter-post\" style=\"background:#333 !important;\"></div>\n<div class=\"container\" style=\"padding-bottom: 50px; max-width:1440px;\"><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\"><h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px; padding-left: 0px !important;\">Overview</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://www.hsbc.com/careers/our-business-areas-and-teams\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Our Teams</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/students-and-graduates/graduate-programmes?page=1&take=30\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Students and Graduates</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/life-at-hsbc\" title=\"\" target=\"_blank\" style=\"color:#fff !important; font-size: 14px; font-weight:400; line-height:26px;\">Life at hsbc</a></li><br>\n<br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">Apply</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://portal.careers.hsbc.com/careers/join?hl=en\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Talent Network</a></li><br>\n<li><a href=\"https://portal.careers.hsbc.com/careers?hl=en\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">View all jobs</a></li><br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">Useful links</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=en_GB\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Privacy Notice</a></li><br>\n<li><a href=\"https://www.hsbc.com/cookie-notice\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Cookie policy</a></li><br>\n<li><a href=\"https://www.hsbc.com/website-accessibility\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Accessibility</a></li>\n<br></ul>\n</div>\n<div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px; margin-top:20px;\">\n<div class=\"col-xs-2\"> <a href=\"https://www.linkedin.com/company/hsbc/\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--linkedin.svg\" alt=\"social-media--linkedin\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.youtube.com/hsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--youtube.svg\" alt=\"social-media--youtube\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.instagram.com/lifeathsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--instagram.svg\" alt=\"social-media--instagram\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"><a href=\"https://www.facebook.com/hsbccareers\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--facebook.svg\" alt=\"social-media--facebook\" loading=\"lazy\"></div>\n</div></div><div class=\"container\" style=\"padding-bottom:50px;\">\n<div class=\"col-xs-2\"></div></div>\n</footer>"
+  },
+  "i18n_overrides_master": {
+   "customContent": {
+    "en": {
+     "JTN_text": "<div class=\"container-fluid\" style=\"max-width:970px;\">\n<div class=\"col-sm-6\"><img src=\"https://static.vscdn.net/images/careers/demo/hsbc/1727794778::woman_waiting_airport.jpg\" alt=\"Woman waiting airport\" style=\"width: 100%;max-width: 100%;border-style: solid;border-width: 0px 4px 0px 0px;border-color: #E60000;\"></div>\n<div class=\"col-sm-6\"><h2 style=\"color: #333333;\nfont-family: Sans-serif !important;font-size: 28px !important;font-weight: 800;text-transform: none;line-height: 42.29px;\">Join our talent network!</h2><p>We\u2019re always looking for people with purpose and ambition who can help us build the bank for the future. We encourage you to sign up to our talent network so that we can update you about job opportunities, careers events and HSBC news in your areas of interest.<br><br><a href=\"https://portal.careers.hsbc.com/careers/join?domain=hsbc.com\" target=\"_blank\"style=\"color: #e60000 !important;\">Join our network</a></p></div></div>"
+    },
+    "fr": {
+     "JTN_text": "<div class=\"container-fluid\" style=\"max-width:970px;\">\n<div class=\"col-sm-6\"><img src=\"https://static.vscdn.net/images/careers/demo/hsbc/1727794778::woman_waiting_airport.jpg\" alt=\"Woman waiting airport\" style=\"width: 100%;max-width: 100%;border-style: solid;border-width: 0px 4px 0px 0px;border-color: #E60000;\"></div>\n<div class=\"col-sm-6\"><h2 style=\"color: #333333;\nfont-family: Sans-serif !important;font-size: 28px !important;font-weight: 800;text-transform: none;line-height: 42.29px;\">Rejoignez notre r\u00e9seau de talents!</h2><p>Nous sommes toujours \u00e0 la recherche de personnes motiv\u00e9es et ambitieuses qui peuvent nous aider \u00e0 b\u00e2tir la banque de demain. Nous vous encourageons \u00e0 vous inscrire \u00e0 notre r\u00e9seau de talents afin que nous puissions vous tenir au courant des possibilit\u00e9s d\u2019emploi, des \u00e9v\u00e9nements de carri\u00e8re et des nouvelles de la HSBC dans vos domaines d\u2019int\u00e9r\u00eat.<br><br><a href=\"https://portal.careers.hsbc.com/careers/join?domain=hsbc.com&hl=fr\" target=\"_blank\"style=\"color: #e60000 !important;\">Rejoignez notre r\u00e9seau</a></p></div></div>"
+    },
+    "es-419": {
+     "JTN_text": "<div class=\"container-fluid\" style=\"max-width:970px;\">\n<div class=\"col-sm-6\"><img src=\"https://static.vscdn.net/images/careers/demo/hsbc-uat-sandbox/1722861194::woman_waiting_airport.jpg\" alt=\"Woman waiting airport\" style=\"width: 100%;max-width: 100%;border-style: solid;border-width: 0px 4px 0px 0px;border-color: #E60000;\"></div>\n<div class=\"col-sm-6\"><h2 style=\"color: #333333;\nfont-family: Sans-serif !important;font-size: 28px !important;font-weight: 800;text-transform: none;line-height: 42.29px;\">\u00a1\u00danete a nuestra red de talentos!</h2><p>Siempre estamos buscando personas con prop\u00f3sito y ambici\u00f3n que puedan ayudarnos a construir el banco para el futuro. Lo alentamos a que se inscriba en nuestra red de talentos para que podamos actualizarlo sobre oportunidades de trabajo, eventos de carreras y noticias de HSBC en sus \u00e1reas de inter\u00e9s.<br><br><a href=\"https://portal.careers.hsbc.com/careers/join?domain=hsbc.com&hl=es-419\" target=\"_blank\"style=\"color: #e60000 !important;\">\u00danete a nuestra comunidad</a></p></div></div>"
+    },
+    "zh-cn": {
+     "JTN_text": "<div class=\"container-fluid\" style=\"max-width:970px;\">\n<div class=\"col-sm-6\"><img src=\"https://static.vscdn.net/images/careers/demo/hsbc-uat-sandbox/1722861194::woman_waiting_airport.jpg\" alt=\"Woman waiting airport\" style=\"width: 100%;max-width: 100%;border-style: solid;border-width: 0px 4px 0px 0px;border-color: #E60000;\"></div>\n<div class=\"col-sm-6\"><h2 style=\"color: #333333;\nfont-family: Sans-serif !important;font-size: 28px !important;font-weight: 800;text-transform: none;line-height: 42.29px;\">\u52a0\u5165\u6211\u5011\u7684\u4eba\u624d\u7db2\u7d61!</h2><p>\u6211\u5011\u4e00\u76f4\u5728\u5c0b\u627e\u6709\u76ee\u6a19\u548c\u96c4\u5fc3\u7684\u4eba\uff0c\u4ed6\u5011\u53ef\u4ee5\u5e6b\u52a9\u6211\u5011\u70ba\u672a\u4f86\u5efa\u7acb\u9280\u884c\u3002\u6211\u5011\u9f13\u52f5\u60a8\u8a3b\u518a\u6211\u5011\u7684\u4eba\u624d\u7db2\u7d61\uff0c\u4ee5\u4fbf\u6211\u5011\u5411\u60a8\u66f4\u65b0\u60a8\u611f\u8208\u8da3\u9818\u57df\u7684\u5de5\u4f5c\u6a5f\u6703\u3001\u8077\u696d\u6d3b\u52d5\u548c\u6ed9\u8c50\u65b0\u805e\u3002<br><br><a href=\"https://portal.careers.hsbc.com/careers/join?domain=hsbc.com&hl=zh-cn\" target=\"_blank\"style=\"color: #e60000 !important;\">\u52a0\u5165\u6211\u5011\u7684\u4eba\u624d\u7db2\u7d61</a></p></div></div>"
+    }
+   },
+   "customNavbarItems": {
+    "en": {
+     "loginPath": "https://career2.successfactors.eu/career?career_company=hsbcholdin&lang=en_GB&company=hsbcholdin&site=&loginFlowRequired=true&_s.crb=ijSHA3vAmk0J%2b965CUVbeBw2MM7FEpt3Xjm87l2h5cw%3d",
+     "surveyPath": "<REPLACE SURVEY URL WITH PRODUCTION URL>&hl=en"
+    },
+    "fr": {
+     "loginPath": "https://career2.successfactors.eu/career?career_company=hsbcholdin&lang=fr_FR&company=hsbcholdin&site=&loginFlowRequired=true&_s.crb=ijSHA3vAmk0J%2b965CUVbeBw2MM7FEpt3Xjm87l2h5cw%3d",
+     "surveyPath": "<REPLACE SURVEY URL WITH PRODUCTION URL>&hl=fr"
+    },
+    "es-419": {
+     "loginPath": "https://career2.successfactors.eu/career?career_company=hsbcholdin&lang=es_MX&company=hsbcholdinT18&site=&loginFlowRequired=true&_s.crb=ijSHA3vAmk0J%2b965CUVbeBw2MM7FEpt3Xjm87l2h5cw%3d",
+     "surveyPath": "<REPLACE SURVEY URL WITH PRODUCTION URL>&hl=es-419"
+    },
+    "zh-cn": {
+     "loginPath": "https://career2.successfactors.eu/career?career_company=hsbcholdin&lang=zh_CN&company=hsbcholdinT18&site=&loginFlowRequired=true&_s.crb=ijSHA3vAmk0J%2b965CUVbeBw2MM7FEpt3Xjm87l2h5cw%3d",
+     "surveyPath": "<REPLACE SURVEY URL WITH PRODUCTION URL>&hl=zh-cn"
+    }
+   },
+   "privacy": {
+    "en": {
+     "privacy_text": "Please confirm that you agree to the <a href='https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=en_GB' target='_blank'>HSBC Data Privacy Notice</a>",
+     "privacy_header": "Data Privacy"
+    },
+    "fr": {
+     "privacy_text": "Veuillez confirmer que vous acceptez la <a href='https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=fr_FR' target='_blank'>Avis de confidentialit\u00e9 des donn\u00e9es de HSBC</a>",
+     "privacy_header": "Data Privacy"
+    },
+    "es-419": {
+     "privacy_text": "Por favor, confirme que acepta la <a href='https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=es_MX' target='_blank'>Aviso de privacidad de datos de HSBC</a>",
+     "privacy_header": "Data Privacy"
+    },
+    "zh-cn": {
+     "privacy_text": "\u8bf7\u786e\u8ba4\u60a8\u540c\u610f <a href='https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=zh_CN' target='_blank'>\u6c47\u4e30\u6570\u636e\u9690\u79c1\u58f0\u660e</a>",
+     "privacy_header": "Data Privacy"
+    }
+   },
+   "custom_html": {
+    "en": {
+     "postApplyText": "",
+     "html_footer": "<style>\n .footer__social__item__icon:hover {\n    filter: brightness(10);\n}\na,a:hover,a:focus,a:active { \ntext-decoration: none; color: inherit}\na {\n-webkit-transition: all .25s ease-in-out;transition: all .25s ease-in-out}\n.hsbcfooter-post {\nbackground: #fff !important; padding: 20px 0; }\n.hsbcfooter-post .inner-left,.hsbcfooter-post .inner-right {\npadding: 20px 0}\n.hsbcfooter-post ul { \nlist-style: none; padding-left: 0; margin: 0 -20px;}\n.hsbcfooter-post ul li { \ndisplay: inline-block;margin: 0 20px}\n.hsbcfooter-post a {\ncolor:#000}\n.hsbcfooter-post a:hover {\ncolor:#000}\n.hsbcfooter-post p {\ncolor: #000}\n.footer a {\n    font-weight: 300;}\n@media (max-width: 768px)\n.hsbcfooter-post p { display: inline-block } \n.hsbcfooter-post p + p { padding-left: 50px }}\n@media (max-width:991px) {\n.hsbcfooter-post { text-align: center;}}\n</style>\n<footer style=\"background:#333 !important;\">\n<div class=\"hsbcfooter-post\" style=\"background:#333 !important;\"></div>\n<div class=\"container\" style=\"padding-bottom: 50px; max-width:1440px;\"><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\"><h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px; padding-left: 0px !important;\">Overview</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://www.hsbc.com/careers/our-business-areas-and-teams\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Our Teams</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/students-and-graduates/graduate-programmes?page=1&take=30\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Students and Graduates</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/life-at-hsbc\" title=\"\" target=\"_blank\" style=\"color:#fff !important; font-size: 14px; font-weight:400; line-height:26px;\">Life at hsbc</a></li><br>\n<br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">Apply</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://portal.careers.hsbc.com/careers/join?hl=en\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Talent Network</a></li><br>\n<li><a href=\"https://portal.careers.hsbc.com/careers?hl=en\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">View all jobs</a></li><br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">Useful links</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=en_GB\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Privacy Notice</a></li><br>\n<li><a href=\"https://www.hsbc.com/cookie-notice\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Cookie policy</a></li><br>\n<li><a href=\"https://www.hsbc.com/website-accessibility\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Accessibility</a></li>\n<br></ul>\n</div>\n<div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px; margin-top:20px;\">\n<div class=\"col-xs-2\"> <a href=\"https://www.linkedin.com/company/hsbc/\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--linkedin.svg\" alt=\"social-media--linkedin\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.youtube.com/hsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--youtube.svg\" alt=\"social-media--youtube\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.instagram.com/lifeathsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--instagram.svg\" alt=\"social-media--instagram\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"><a href=\"https://www.facebook.com/hsbccareers\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--facebook.svg\" alt=\"social-media--facebook\" loading=\"lazy\"></div>\n</div></div><div class=\"container\" style=\"padding-bottom:50px;\">\n<div class=\"col-xs-2\"></div></div>\n</footer>"
+    },
+    "fr": {
+     "postApplyText": "Merci de votre candidature !",
+     "html_footer": "<style>\n .footer__social__item__icon:hover {\n    filter: brightness(10);\n}\na,a:hover,a:focus,a:active { \ntext-decoration: none; color: inherit}\na {\n-webkit-transition: all .25s ease-in-out;transition: all .25s ease-in-out}\n.hsbcfooter-post {\nbackground: #fff !important; padding: 20px 0; }\n.hsbcfooter-post .inner-left,.hsbcfooter-post .inner-right {\npadding: 20px 0}\n.hsbcfooter-post ul { \nlist-style: none; padding-left: 0; margin: 0 -20px;}\n.hsbcfooter-post ul li { \ndisplay: inline-block;margin: 0 20px}\n.hsbcfooter-post a {\ncolor:#000}\n.hsbcfooter-post a:hover {\ncolor:#000}\n.hsbcfooter-post p {\ncolor: #000}\n.footer a {\n    font-weight: 300;}\n@media (max-width: 768px)\n.hsbcfooter-post p { display: inline-block } \n.hsbcfooter-post p + p { padding-left: 50px }}\n@media (max-width:991px) {\n.hsbcfooter-post { text-align: center;}}\n</style>\n<footer style=\"background:#333 !important;\">\n<div class=\"hsbcfooter-post\" style=\"background:#333 !important;\"></div>\n<div class=\"container\" style=\"padding-bottom: 50px; max-width:1440px;\"><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\"><h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px; padding-left: 0px !important;\">Aper\u00e7u</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://www.hsbc.com/careers/our-business-areas-and-teams\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Nos \u00e9quipes</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/students-and-graduates/graduate-programmes?page=1&take=30\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">\u00c9tudiants et dipl\u00f4m\u00e9s</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/life-at-hsbc\" title=\"\" target=\"_blank\" style=\"color:#fff !important; font-size: 14px; font-weight:400; line-height:26px;\">La vie chez hsbc</a></li><br>\n<br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">Appliquer</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://portal.careers.hsbc.com/careers/join?hl=fr\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">R\u00e9seau de talents</a></li><br>\n<li><a href=\"https://portal.careers.hsbc.com/careers?hl=fr\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Voir tous les emplois</a></li><br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">Liens utiles</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=fr_FR\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Avis de confidentialit\u00e9</a></li><br>\n<li><a href=\"https://www.hsbc.com/cookie-notice\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Politique en mati\u00e8re de cookies</a></li><br>\n<li><a href=\"https://www.hsbc.com/website-accessibility\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Accessibilit\u00e9</a></li>\n<br></ul>\n</div>\n<div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px; margin-top:20px;\">\n<div class=\"col-xs-2\"> <a href=\"https://www.linkedin.com/company/hsbc/\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--linkedin.svg\" alt=\"social-media--linkedin\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.youtube.com/hsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--youtube.svg\" alt=\"social-media--youtube\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.instagram.com/lifeathsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--instagram.svg\" alt=\"social-media--instagram\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"><a href=\"https://www.facebook.com/hsbccareers\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--facebook.svg\" alt=\"social-media--facebook\" loading=\"lazy\"></div>\n</div></div><div class=\"container\" style=\"padding-bottom:50px;\">\n<div class=\"col-xs-2\"></div></div>\n</footer>"
+    },
+    "es-419": {
+     "postApplyText": "",
+     "html_footer": "<style>\n .footer__social__item__icon:hover {\n    filter: brightness(10);\n}\na,a:hover,a:focus,a:active { \ntext-decoration: none; color: inherit}\na {\n-webkit-transition: all .25s ease-in-out;transition: all .25s ease-in-out}\n.hsbcfooter-post {\nbackground: #fff !important; padding: 20px 0; }\n.hsbcfooter-post .inner-left,.hsbcfooter-post .inner-right {\npadding: 20px 0}\n.hsbcfooter-post ul { \nlist-style: none; padding-left: 0; margin: 0 -20px;}\n.hsbcfooter-post ul li { \ndisplay: inline-block;margin: 0 20px}\n.hsbcfooter-post a {\ncolor:#000}\n.hsbcfooter-post a:hover {\ncolor:#000}\n.hsbcfooter-post p {\ncolor: #000}\n.footer a {\n    font-weight: 300;}\n@media (max-width: 768px)\n.hsbcfooter-post p { display: inline-block } \n.hsbcfooter-post p + p { padding-left: 50px }}\n@media (max-width:991px) {\n.hsbcfooter-post { text-align: center;}}\n</style>\n<footer style=\"background:#333 !important;\">\n<div class=\"hsbcfooter-post\" style=\"background:#333 !important;\"></div>\n<div class=\"container\" style=\"padding-bottom: 50px; max-width:1440px;\"><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\"><h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px; padding-left: 0px !important;\">Visi\u00f3n general</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://www.hsbc.com/careers/our-business-areas-and-teams\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Nuestros Equipos</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/students-and-graduates/graduate-programmes?page=1&take=30\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Estudiantes y Graduados</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/life-at-hsbc\" title=\"\" target=\"_blank\" style=\"color:#fff !important; font-size: 14px; font-weight:400; line-height:26px;\">La vida en hsbc</a></li><br>\n<br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">Aplicar</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://portal.careers.hsbc.com/careers/join?hl=es-419\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Red de Talentos</a></li><br>\n<li><a href=\"https://portal.careers.hsbc.com/careers?hl=es-419\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Ver todos los trabajos</a></li><br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">Enlaces de inter\u00e9s</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=es_MX\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Aviso de privacidad</a></li><br>\n<li><a href=\"https://www.hsbc.com/cookie-notice\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Pol\u00edtica de cookies</a></li><br>\n<li><a href=\"https://www.hsbc.com/website-accessibility\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Accesibilidad</a></li>\n<br></ul>\n</div>\n<div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px; margin-top:20px;\">\n<div class=\"col-xs-2\"> <a href=\"https://www.linkedin.com/company/hsbc/\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--linkedin.svg\" alt=\"social-media--linkedin\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.youtube.com/hsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--youtube.svg\" alt=\"social-media--youtube\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.instagram.com/lifeathsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--instagram.svg\" alt=\"social-media--instagram\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"><a href=\"https://www.facebook.com/hsbccareers\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--facebook.svg\" alt=\"social-media--facebook\" loading=\"lazy\"></div>\n</div></div><div class=\"container\" style=\"padding-bottom:50px;\">\n<div class=\"col-xs-2\"></div></div>\n</footer>"
+    },
+    "zh-cn": {
+     "postApplyText": "",
+     "html_footer": "<style>\n .footer__social__item__icon:hover {\n    filter: brightness(10);\n}\na,a:hover,a:focus,a:active { \ntext-decoration: none; color: inherit}\na {\n-webkit-transition: all .25s ease-in-out;transition: all .25s ease-in-out}\n.hsbcfooter-post {\nbackground: #fff !important; padding: 20px 0; }\n.hsbcfooter-post .inner-left,.hsbcfooter-post .inner-right {\npadding: 20px 0}\n.hsbcfooter-post ul { \nlist-style: none; padding-left: 0; margin: 0 -20px;}\n.hsbcfooter-post ul li { \ndisplay: inline-block;margin: 0 20px}\n.hsbcfooter-post a {\ncolor:#000}\n.hsbcfooter-post a:hover {\ncolor:#000}\n.hsbcfooter-post p {\ncolor: #000}\n.footer a {\n    font-weight: 300;}\n@media (max-width: 768px)\n.hsbcfooter-post p { display: inline-block } \n.hsbcfooter-post p + p { padding-left: 50px }}\n@media (max-width:991px) {\n.hsbcfooter-post { text-align: center;}}\n</style>\n<footer style=\"background:#333 !important;\">\n<div class=\"hsbcfooter-post\" style=\"background:#333 !important;\"></div>\n<div class=\"container\" style=\"padding-bottom: 50px; max-width:1440px;\"><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\"><h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px; padding-left: 0px !important;\">\u6982\u89c8</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://www.hsbc.com/careers/our-business-areas-and-teams\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">\u6211\u4eec\u7684\u56e2\u961f</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/students-and-graduates/graduate-programmes?page=1&take=30\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">\u5b66\u751f\u548c\u6bd5\u4e1a\u751f</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/life-at-hsbc\" title=\"\" target=\"_blank\" style=\"color:#fff !important; font-size: 14px; font-weight:400; line-height:26px;\">\u5728\u6c47\u4e30\u7684\u751f\u6d3b</a></li><br>\n<br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">\u7533\u8bf7</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://portal.careers.hsbc.com/careers/join?hl=zh-cn\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">\u4eba\u624d\u7f51\u7edc</a></li><br>\n<li><a href=\"https://portal.careers.hsbc.com/careers?hl=zh-cn\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">\u67e5\u770b\u6240\u6709\u804c\u4f4d</a></li><br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">\u5b9e\u7528\u94fe\u63a5</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=zh_CN\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">\u9690\u79c1\u58f0\u660e</a></li><br>\n<li><a href=\"https://www.hsbc.com/cookie-notice\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Cookie \u653f\u7b56</a></li><br>\n<li><a href=\"https://www.hsbc.com/website-accessibility\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">\u65e0\u969c\u788d\u8bbf\u95ee</a></li>\n<br></ul>\n</div>\n<div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px; margin-top:20px;\">\n<div class=\"col-xs-2\"> <a href=\"https://www.linkedin.com/company/hsbc/\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--linkedin.svg\" alt=\"social-media--linkedin\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.youtube.com/hsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--youtube.svg\" alt=\"social-media--youtube\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.instagram.com/lifeathsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--instagram.svg\" alt=\"social-media--instagram\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"><a href=\"https://www.facebook.com/hsbccareers\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--facebook.svg\" alt=\"social-media--facebook\" loading=\"lazy\"></div>\n</div></div><div class=\"container\" style=\"padding-bottom:50px;\">\n<div class=\"col-xs-2\"></div></div>\n</footer>"
+    }
+   },
+   "talentNetworkBranding": {
+    "en": {
+     "postApplyText": "",
+     "TN_html_footer": "<style>\n .footer__social__item__icon:hover {\n    filter: brightness(10);\n}\na,a:hover,a:focus,a:active { \ntext-decoration: none; color: inherit}\na {\n-webkit-transition: all .25s ease-in-out;transition: all .25s ease-in-out}\n.hsbcfooter-post {\nbackground: #fff !important; padding: 20px 0; }\n.hsbcfooter-post .inner-left,.hsbcfooter-post .inner-right {\npadding: 20px 0}\n.hsbcfooter-post ul { \nlist-style: none; padding-left: 0; margin: 0 -20px;}\n.hsbcfooter-post ul li { \ndisplay: inline-block;margin: 0 20px}\n.hsbcfooter-post a {\ncolor:#000}\n.hsbcfooter-post a:hover {\ncolor:#000}\n.hsbcfooter-post p {\ncolor: #000}\n.footer a {\n    font-weight: 300;}\n@media (max-width: 768px)\n.hsbcfooter-post p { display: inline-block } \n.hsbcfooter-post p + p { padding-left: 50px }}\n@media (max-width:991px) {\n.hsbcfooter-post { text-align: center;}}\n</style>\n<footer style=\"background:#333 !important;\">\n<div class=\"hsbcfooter-post\" style=\"background:#333 !important;\"></div>\n<div class=\"container\" style=\"padding-bottom: 50px; max-width:1440px;\"><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\"><h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px; padding-left: 0px !important;\">Overview</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://www.hsbc.com/careers/our-business-areas-and-teams\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Our Teams</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/students-and-graduates/graduate-programmes?page=1&take=30\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Students and Graduates</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/life-at-hsbc\" title=\"\" target=\"_blank\" style=\"color:#fff !important; font-size: 14px; font-weight:400; line-height:26px;\">Life at hsbc</a></li><br>\n<br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">Apply</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://portal.careers.hsbc.com/careers/join?hl=en\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Talent Network</a></li><br>\n<li><a href=\"https://portal.careers.hsbc.com/careers?hl=en\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">View all jobs</a></li><br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">Useful links</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=en_GB\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Privacy Notice</a></li><br>\n<li><a href=\"https://www.hsbc.com/cookie-notice\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Cookie policy</a></li><br>\n<li><a href=\"https://www.hsbc.com/website-accessibility\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Accessibility</a></li>\n<br></ul>\n</div>\n<div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px; margin-top:20px;\">\n<div class=\"col-xs-2\"> <a href=\"https://www.linkedin.com/company/hsbc/\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--linkedin.svg\" alt=\"social-media--linkedin\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.youtube.com/hsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--youtube.svg\" alt=\"social-media--youtube\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.instagram.com/lifeathsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--instagram.svg\" alt=\"social-media--instagram\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"><a href=\"https://www.facebook.com/hsbccareers\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--facebook.svg\" alt=\"social-media--facebook\" loading=\"lazy\"></div>\n</div></div><div class=\"container\" style=\"padding-bottom:50px;\">\n<div class=\"col-xs-2\"></div></div>\n</footer>"
+    },
+    "fr": {
+     "postApplyText": "Merci de votre candidature !",
+     "TN_html_footer": "<style>\n .footer__social__item__icon:hover {\n    filter: brightness(10);\n}\na,a:hover,a:focus,a:active { \ntext-decoration: none; color: inherit}\na {\n-webkit-transition: all .25s ease-in-out;transition: all .25s ease-in-out}\n.hsbcfooter-post {\nbackground: #fff !important; padding: 20px 0; }\n.hsbcfooter-post .inner-left,.hsbcfooter-post .inner-right {\npadding: 20px 0}\n.hsbcfooter-post ul { \nlist-style: none; padding-left: 0; margin: 0 -20px;}\n.hsbcfooter-post ul li { \ndisplay: inline-block;margin: 0 20px}\n.hsbcfooter-post a {\ncolor:#000}\n.hsbcfooter-post a:hover {\ncolor:#000}\n.hsbcfooter-post p {\ncolor: #000}\n.footer a {\n    font-weight: 300;}\n@media (max-width: 768px)\n.hsbcfooter-post p { display: inline-block } \n.hsbcfooter-post p + p { padding-left: 50px }}\n@media (max-width:991px) {\n.hsbcfooter-post { text-align: center;}}\n</style>\n<footer style=\"background:#333 !important;\">\n<div class=\"hsbcfooter-post\" style=\"background:#333 !important;\"></div>\n<div class=\"container\" style=\"padding-bottom: 50px; max-width:1440px;\"><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\"><h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px; padding-left: 0px !important;\">Aper\u00e7u</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://www.hsbc.com/careers/our-business-areas-and-teams\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Nos \u00e9quipes</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/students-and-graduates/graduate-programmes?page=1&take=30\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">\u00c9tudiants et dipl\u00f4m\u00e9s</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/life-at-hsbc\" title=\"\" target=\"_blank\" style=\"color:#fff !important; font-size: 14px; font-weight:400; line-height:26px;\">La vie chez hsbc</a></li><br>\n<br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">Appliquer</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://portal.careers.hsbc.com/careers/join?hl=fr\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">R\u00e9seau de talents</a></li><br>\n<li><a href=\"https://portal.careers.hsbc.com/careers?hl=fr\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Voir tous les emplois</a></li><br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">Liens utiles</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=fr_FR\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Avis de confidentialit\u00e9</a></li><br>\n<li><a href=\"https://www.hsbc.com/cookie-notice\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Politique en mati\u00e8re de cookies</a></li><br>\n<li><a href=\"https://www.hsbc.com/website-accessibility\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Accessibilit\u00e9</a></li>\n<br></ul>\n</div>\n<div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px; margin-top:20px;\">\n<div class=\"col-xs-2\"> <a href=\"https://www.linkedin.com/company/hsbc/\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--linkedin.svg\" alt=\"social-media--linkedin\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.youtube.com/hsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--youtube.svg\" alt=\"social-media--youtube\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.instagram.com/lifeathsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--instagram.svg\" alt=\"social-media--instagram\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"><a href=\"https://www.facebook.com/hsbccareers\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--facebook.svg\" alt=\"social-media--facebook\" loading=\"lazy\"></div>\n</div></div><div class=\"container\" style=\"padding-bottom:50px;\">\n<div class=\"col-xs-2\"></div></div>\n</footer>"
+    },
+    "es-419": {
+     "postApplyText": "",
+     "TN_html_footer": "<style>\n .footer__social__item__icon:hover {\n    filter: brightness(10);\n}\na,a:hover,a:focus,a:active { \ntext-decoration: none; color: inherit}\na {\n-webkit-transition: all .25s ease-in-out;transition: all .25s ease-in-out}\n.hsbcfooter-post {\nbackground: #fff !important; padding: 20px 0; }\n.hsbcfooter-post .inner-left,.hsbcfooter-post .inner-right {\npadding: 20px 0}\n.hsbcfooter-post ul { \nlist-style: none; padding-left: 0; margin: 0 -20px;}\n.hsbcfooter-post ul li { \ndisplay: inline-block;margin: 0 20px}\n.hsbcfooter-post a {\ncolor:#000}\n.hsbcfooter-post a:hover {\ncolor:#000}\n.hsbcfooter-post p {\ncolor: #000}\n.footer a {\n    font-weight: 300;}\n@media (max-width: 768px)\n.hsbcfooter-post p { display: inline-block } \n.hsbcfooter-post p + p { padding-left: 50px }}\n@media (max-width:991px) {\n.hsbcfooter-post { text-align: center;}}\n</style>\n<footer style=\"background:#333 !important;\">\n<div class=\"hsbcfooter-post\" style=\"background:#333 !important;\"></div>\n<div class=\"container\" style=\"padding-bottom: 50px; max-width:1440px;\"><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\"><h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px; padding-left: 0px !important;\">Visi\u00f3n general</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://www.hsbc.com/careers/our-business-areas-and-teams\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Nuestros Equipos</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/students-and-graduates/graduate-programmes?page=1&take=30\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Estudiantes y Graduados</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/life-at-hsbc\" title=\"\" target=\"_blank\" style=\"color:#fff !important; font-size: 14px; font-weight:400; line-height:26px;\">La vida en hsbc</a></li><br>\n<br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">Aplicar</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://portal.careers.hsbc.com/careers/join?hl=es-419\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Red de Talentos</a></li><br>\n<li><a href=\"https://portal.careers.hsbc.com/careers?hl=es-419\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Ver todos los trabajos</a></li><br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">Enlaces de inter\u00e9s</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=es_MX\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Aviso de privacidad</a></li><br>\n<li><a href=\"https://www.hsbc.com/cookie-notice\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Pol\u00edtica de cookies</a></li><br>\n<li><a href=\"https://www.hsbc.com/website-accessibility\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Accesibilidad</a></li>\n<br></ul>\n</div>\n<div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px; margin-top:20px;\">\n<div class=\"col-xs-2\"> <a href=\"https://www.linkedin.com/company/hsbc/\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--linkedin.svg\" alt=\"social-media--linkedin\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.youtube.com/hsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--youtube.svg\" alt=\"social-media--youtube\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.instagram.com/lifeathsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--instagram.svg\" alt=\"social-media--instagram\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"><a href=\"https://www.facebook.com/hsbccareers\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--facebook.svg\" alt=\"social-media--facebook\" loading=\"lazy\"></div>\n</div></div><div class=\"container\" style=\"padding-bottom:50px;\">\n<div class=\"col-xs-2\"></div></div>\n</footer>"
+    },
+    "zh-cn": {
+     "postApplyText": "",
+     "TN_html_footer": "<style>\n .footer__social__item__icon:hover {\n    filter: brightness(10);\n}\na,a:hover,a:focus,a:active { \ntext-decoration: none; color: inherit}\na {\n-webkit-transition: all .25s ease-in-out;transition: all .25s ease-in-out}\n.hsbcfooter-post {\nbackground: #fff !important; padding: 20px 0; }\n.hsbcfooter-post .inner-left,.hsbcfooter-post .inner-right {\npadding: 20px 0}\n.hsbcfooter-post ul { \nlist-style: none; padding-left: 0; margin: 0 -20px;}\n.hsbcfooter-post ul li { \ndisplay: inline-block;margin: 0 20px}\n.hsbcfooter-post a {\ncolor:#000}\n.hsbcfooter-post a:hover {\ncolor:#000}\n.hsbcfooter-post p {\ncolor: #000}\n.footer a {\n    font-weight: 300;}\n@media (max-width: 768px)\n.hsbcfooter-post p { display: inline-block } \n.hsbcfooter-post p + p { padding-left: 50px }}\n@media (max-width:991px) {\n.hsbcfooter-post { text-align: center;}}\n</style>\n<footer style=\"background:#333 !important;\">\n<div class=\"hsbcfooter-post\" style=\"background:#333 !important;\"></div>\n<div class=\"container\" style=\"padding-bottom: 50px; max-width:1440px;\"><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\"><h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px; padding-left: 0px !important;\">\u6982\u89c8</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://www.hsbc.com/careers/our-business-areas-and-teams\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">\u6211\u4eec\u7684\u56e2\u961f</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/students-and-graduates/graduate-programmes?page=1&take=30\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">\u5b66\u751f\u548c\u6bd5\u4e1a\u751f</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/life-at-hsbc\" title=\"\" target=\"_blank\" style=\"color:#fff !important; font-size: 14px; font-weight:400; line-height:26px;\">\u5728\u6c47\u4e30\u7684\u751f\u6d3b</a></li><br>\n<br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">\u7533\u8bf7</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://portal.careers.hsbc.com/careers/join?hl=zh-cn\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">\u4eba\u624d\u7f51\u7edc</a></li><br>\n<li><a href=\"https://portal.careers.hsbc.com/careers?hl=zh-cn\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">\u67e5\u770b\u6240\u6709\u804c\u4f4d</a></li><br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">\u5b9e\u7528\u94fe\u63a5</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=zh_CN\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">\u9690\u79c1\u58f0\u660e</a></li><br>\n<li><a href=\"https://www.hsbc.com/cookie-notice\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Cookie \u653f\u7b56</a></li><br>\n<li><a href=\"https://www.hsbc.com/website-accessibility\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">\u65e0\u969c\u788d\u8bbf\u95ee</a></li>\n<br></ul>\n</div>\n<div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px; margin-top:20px;\">\n<div class=\"col-xs-2\"> <a href=\"https://www.linkedin.com/company/hsbc/\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--linkedin.svg\" alt=\"social-media--linkedin\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.youtube.com/hsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--youtube.svg\" alt=\"social-media--youtube\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.instagram.com/lifeathsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--instagram.svg\" alt=\"social-media--instagram\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"><a href=\"https://www.facebook.com/hsbccareers\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--facebook.svg\" alt=\"social-media--facebook\" loading=\"lazy\"></div>\n</div></div><div class=\"container\" style=\"padding-bottom:50px;\">\n<div class=\"col-xs-2\"></div></div>\n</footer>"
+    }
+   },
+   "privacyLink": {
+    "en": {
+     "privacyLink": "https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=en_GB"
+    },
+    "fr": {
+     "privacyLink": "https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=fr_FR"
+    },
+    "es-419": {
+     "privacyLink": "https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=es_MX"
+    },
+    "zh-cn": {
+     "privacyLink": "https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=zh_CN"
+    }
+   }
+  },
+  "homePageHeroBanner": {
+   "opacity": 0.9,
+   "image": "https://static.vscdn.net/images/careers/demo/hsbc/1758169720::External_Honeycomb_Banner_2025_v2.png",
+   "title": "Build your career at HSBC",
+   "hideInMobileView": false,
+   "useImage": 1
+  },
+  "talentNetworkText": "<p style='text-align: justify;'>Complete the form below to be considered for current and future roles at HSBC. By sharing your resume, our recruiters will be able to match open roles as they arise to your skills and experience. If we identify a role that we feel would be a good match for you, you\u2019ll be contacted directly.</p><p style='text-align: justify;'>You can still apply directly to open roles at HSBC without completing this form. To view all current vacancies, click <a href=\"https://www.hsbc.com/careers\"style=\"color:#DB0011;text-decoration:underline;\"target=\"_blank\"rel=\"noopener noreferrer\">here</a></p>",
+  "navBar": {
+   "color": "#ffffff",
+   "background": "#ffffff",
+   "opacity": 1,
+   "image": "https://static.vscdn.net/images/careers/demo/hsbc/1727794759::hsbc-logo-200x25.svg",
+   "link": "https://portal.careers.hsbc.com/careers/"
+  },
+  "privacy": {
+   "text": "Please confirm that you agree to the <a href='https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=en_GB' target='_blank'>HSBC Data Privacy Notice</a>",
+   "button": "Agree",
+   "title": "Data Privacy"
+  },
+  "privacyLink": "https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=en_GB",
+  "uploadResumeModal": {
+   "title": "Welcome to {company_name}'s Career Center",
+   "subtitle": "Streamline your search by uploading your resume to be matched with positions that best suit your qualifications.",
+   "disclaimer": "**Uploading a resume is not a formal application for employment**"
+  },
+  "perks": [
+   {
+    "icon": "fa-hand-holding-heart",
+    "description": "We offer free, confidential 24/7 access to counselling, manager mental health training, and mindfulness apps to help you manage stress. That\u2019s why three out of four colleagues feel comfortable talking to their managers about their mental health \u2013 and we ranked #1 global employer in the CCLA Global 100 Mental Health Benchmark.",
+    "title": "Mental health"
+   },
+   {
+    "icon": "fa-dumbbell",
+    "description": "We provide comprehensive medical benefits and access to regular health assessments*. We\u2019ll also support you to lead a healthy and active lifestyle, with access to personalised app-driven tools and gyms*.*Availability depends on location; additional charges may apply.",
+    "title": "Physical health"
+   },
+   {
+    "icon": "fa-money-check-alt",
+    "description": "We help you prepare for your future by building retirement savings and giving you the opportunity to invest in HSBC shares**. We provide financial protection such as life insurance, so you have peace of mind. We also provide education tools to help you make the right financial choices.**All employee share plans are available in 32 markets.",
+    "title": "Financial health"
+   },
+   {
+    "icon": "fa-home",
+    "description": "We\u2019ll support you to adopt flexible and alternative ways of working, where possible, including working from home and different hours. We give time off for the moments that matter; and have Employee Resource Groups (ERGs) that connect on the subjects that matter to you. That\u2019s why three in four colleagues say they can integrate their work and personal life positively.",
+    "title": "Social health"
+   }
+  ],
+  "custom_style": {
+   "css": ".apply .navbar { position: static; text-transform: capitalize !important}\n.custom-jd-container .custom-jd-field {width:33% !important; padding: 10px !important;}\n.custom-jd-container .custom-jd-field.custom-jd-field--stacked {width:100% !important;}\n.career-custom-navbar-items-container {margin-right: 1px !important;}\n.custom-navbar-item {margin-right: 20px !important;}\n.navbar img { height: 25px !important;}\n.refer .navbar img { height: 350px !important;}\n.nav-item a { color: #db0111 !important;}\n.ef-dropdown.language-dropdown  { color: #db0111 !important; font-size: 1.2rem !important}\n.join-tn-link, .custom-navbar-item {color: #000 !important; font-size: 1.2rem !important; position: relative; top: 10px;}\n.job-insights-sub-title, .get-matched-sub-title {text-transform:none !important;}\n.refer .user-name { color: #db0111 !important;}\n.fixed-top { background-color: #000 !important; } \n.jumbotron h1{text-shadow: 1px 1px 4px #000, 0 0 15px #000;}\n.join-tn-link, .custom-navbar-item {color: #000 !important; position: relative; top: 10px;}\n.join-tn-link {color: #000 !important; font-weight:bold !important; }\n.candidate-login-link {color: #db0111 !important; font-weight:bold !important; }\n.hero-image {height: 200px !important;} \n\n/*card*/\n.job-card-container{border-radius:0 !important;}\n.position-card .position-title{color: #000 !important}\n.search-results-main-container .position-cards-container .card-selected {\n    border: 1px solid #e5e6e7!important;\n    border-left: 8px solid #db0111!important;\n    /* box-shadow: 3px 7px 3px -6px #aaa; */\n}\n\n/*Buttons*/ \n.go-button{background-color: #db0111 !important; border-color: #fff !important; color: #fff !important; border-radius:0 !important; border-style: none;}\n.advanced-options-button{color: rgb(219,1,17) !important}\n.btn {border-radius:0 !important;}\n.btn-sm {border-radius:0 !important;}\n.btn:hover {border-color: #db0111 !important;}\n.privacy-agreement {max-height: 100% !important; text-align: center !important}\n\n#pcs-body-container.redesigned-nux .upload-resume-container .privacy-agreement-container .privacy-agreement .action-buttons .btn-sm.btn-secondary, .mobile-map-search.redesigned-nux .upload-resume-container .privacy-agreement-container .privacy-agreement .action-buttons .btn-sm.btn-secondary\n{border-color: black !important; color:black !important;}\n.btn-secondary  {border-color: black !important; color:black !important; font-weight:100!important}\n.btn-secondary:hover  {border-color: black !important; color:black !important;}\n#pcs-body-container.redesigned-nux .upload-resume-container .privacy-agreement-container .privacy-agreement .action-buttons .btn-sm.btn-secondary, .mobile-map-search.redesigned-nux .upload-resume-container .privacy-agreement-container .privacy-agreement .action-buttons .btn-sm.btn-secondary\n{border-color: black !important; color:black !important;}\n\n.btn-sm btn-secondary pointer cancel-bt {border-color: #db0111 !important; }\n{background:#db0111!important;border-color: #db0111 !important; color:white !important}\n#pcs-body-container.redesigned-nux .upload-resume-container .privacy-agreement-container .privacy-agreement .action-buttons .btn-sm.btn-primary, .mobile-map-search.redesigned-nux .upload-resume-container .privacy-agreement-container .privacy-agreement .action-buttons .btn-sm.btn-primary\n{background:#db0111!important;border-color: #db0111 !important; color:white !important}\n.btn-primary {background-color: #db0111 !important; }\n.btn-primary:hover {background-color: #db0111 !important; }\n.apply-form .btn-primary{background:#db0111!important;border-color: #db0111 !important; color:white !important}\n.position-apply-button,.add-to-job-cart-button{ border-color: #db0111 !important; color: white !important}\n.position-apply-button:hover {background: #db0111 !important; color: #ffffff !important; }\n\n.job-cart-button, .add-to-job-cart-button, .upload-resume-button {color: #db0111 !important;}\n.personalization-bar{background-color: #db0111 !important;color:#ffffff !important }\n.job-cart-button:hover, .add-to-job-cart-button:hover {color: #db0111 !important;}\n.reset-filters {color: #db0111 !important;} \n.position-facets .pillTitle {color: #DD1D21 !important;} \n.btn-primary {background-color: #db0111 !important; }\n.btn-primary:hover {background-color: #db0111 !important; }\n.action-buttons .btn-sm.btn-secondary { border: 1px solid #2C8CC9 !important; }\n.accordion .accordion-section .arrow{color:white !important}\n.position-apply-button,.add-to-job-cart-button{ border-color: #db0111 !important; color: white !important}\n.position-apply-button:hover {background: #BA1110 !important; color: #ffffff !important; }\n.fa-share {color: #db0111;}\n.perk-icon{color: rgb(219,1,17) !important}\n\n.position-count-message{color: #FFFFFF;}\n.profile-dropdown .dropdown-title {color: #db0111}\n.upload-resume-modal .dropzone-container .btn {background-color: #db0111 !important;}\n.apply-form .btn-primary{background:#db0111!important;border-color: #db0111 !important; color:white !important}\n.perk .perk-description {padding-left: 20px !important; padding-right: 20px !important;}\n.related-blog .blog-title { color: #000; font-size: 15px !important; font-weight: 600 !important;} \n\n/* search */\n.pillContainer:hover {border-color: #db0111 !important;}\n\n/*FONTS */\n.job-card-container .info-tag p {font-weight: 100!important; color: black !important;}\n.resume-name {color: black; }\n.link--chevron {\n    position: relative;\n    display: inline-block;\n    -moz-transition: transform 0.3s ease-in-out;\n    -webkit-transition: transform 0.3s ease-in-out;\n    -o-transition: transform 0.3s ease-in-out;\n    transition: transform 0.3s ease-in-out;\n}\n.data-privacy-link a {    color: #db0111!important;}\n.all-positions-header,.col-md-12.position-job-description-column ,.position-full-card .position-title, h2{\n    color: black;\n}\n.upload-resume-title { color:white;}\n\n/*MOBILE*/\n@media screen and (max-width: 992px) {\n    .custom-navbar-item {\n        font-size: 16px !important;\n    }\n.navbar img { height: 45px !important;}\n}\n@media screen and (max-width: 992px) {\n     .join-tn-link {\n        font-size: 16px !important;\n    }\n}\n@media screen and (max-width: 791px) {\n    .hamburger-menu-open {\n        z-index: 3 !important;\n    }\n.custom-jd-field.col-md-2\n{    float: left !important;\n    padding: 0px !important; \nwidth:50% !important; }\n\n.navbar img { height: 30px !important;}\n.hero-image.map-enabled, .hero-bg-img.map-enabled, .hero-bg-img {\n            content: url( \n'https://static.vscdn.net/images/careers/demo/hsbc/1731572410::HSBC+Mobile'); \n}\n}\n/* SURVEY FORM STYLES */\n.survey-logo { display: none !important; }\n#page-wrapper .wrapper-content .full-page-survey { margin-top: 200px !important; }\n.rating-form-element label { text-align: left !important; }\n.question-form-container .feedback-body .form-group label [class^='questionTitle'], .rating-form-element label [class^='questionTitle'] { justify-content: flex-start !important; }"
+  },
+  "max_applications_refer": 100,
+  "favicons": {
+   "favicon": "https://static.vscdn.net/images/careers/demo/hsbc/1727956206::favicon.png"
+  },
+  "applyButton": {
+   "background": "#db0011"
+  },
+  "talentNetworkHeroBanner": {
+   "background": "#d0021b",
+   "image": "https://static.vscdn.net/images/careers/demo/hsbc/1758169720::External_Honeycomb_Banner_2025_v2.png",
+   "opacity": 0.21,
+   "useImage": 1
+  },
+  "hideJobCart": true,
+  "talentNetworkBranding": {
+   "custom_html": {
+    "footer": "<style>\n .footer__social__item__icon:hover {\n    filter: brightness(10);\n}\na,a:hover,a:focus,a:active { \ntext-decoration: none; color: inherit}\na {\n-webkit-transition: all .25s ease-in-out;transition: all .25s ease-in-out}\n.hsbcfooter-post {\nbackground: #fff !important; padding: 20px 0; }\n.hsbcfooter-post .inner-left,.hsbcfooter-post .inner-right {\npadding: 20px 0}\n.hsbcfooter-post ul { \nlist-style: none; padding-left: 0; margin: 0 -20px;}\n.hsbcfooter-post ul li { \ndisplay: inline-block;margin: 0 20px}\n.hsbcfooter-post a {\ncolor:#000}\n.hsbcfooter-post a:hover {\ncolor:#000}\n.hsbcfooter-post p {\ncolor: #000}\n.footer a {\n    font-weight: 300;}\n@media (max-width: 768px)\n.hsbcfooter-post p { display: inline-block } \n.hsbcfooter-post p + p { padding-left: 50px }}\n@media (max-width:991px) {\n.hsbcfooter-post { text-align: center;}}\n</style>\n<footer style=\"background:#333 !important;\">\n<div class=\"hsbcfooter-post\" style=\"background:#333 !important;\"></div>\n<div class=\"container\" style=\"padding-bottom: 50px; max-width:1440px;\"><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\"><h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px; padding-left: 0px !important;\">Overview</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://www.hsbc.com/careers/our-business-areas-and-teams\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Our Teams</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/students-and-graduates/graduate-programmes?page=1&take=30\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Students and Graduates</a></li><br>\n<li><a href=\"https://www.hsbc.com/careers/life-at-hsbc\" title=\"\" target=\"_blank\" style=\"color:#fff !important; font-size: 14px; font-weight:400; line-height:26px;\">Life at hsbc</a></li><br>\n<br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">Apply</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://portal.careers.hsbc.com/careers/join?hl=en\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Talent Network</a></li><br>\n<li><a href=\"https://portal.careers.hsbc.com/careers?hl=en\" title=\"\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">View all jobs</a></li><br></ul></div><div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px;\">\n<h2 style=\"font-size: 20px !important; text-align: left;color: #fff !important; font-weight:400; line-height:26px; margin-bottom: 25px;padding-left: 0px !important;\">Useful links</h2>\n<ul style=\"list-style-type: none; text-align: left; padding-inline-start: 0px;\">\n<li><a href=\"https://apply.careers.hsbc.com/content/Privacy-Statement/?locale=en_GB\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Privacy Notice</a></li><br>\n<li><a href=\"https://www.hsbc.com/cookie-notice\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Cookie policy</a></li><br>\n<li><a href=\"https://www.hsbc.com/website-accessibility\" title=\"\" target=\"_blank\" style=\"color:#fff!important; font-size: 14px; font-weight:400; line-height:26px;\">Accessibility</a></li>\n<br></ul>\n</div>\n<div class=\"col-sm-6 col-md-3\" style=\"padding-top: 20px; margin-top:20px;\">\n<div class=\"col-xs-2\"> <a href=\"https://www.linkedin.com/company/hsbc/\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--linkedin.svg\" alt=\"social-media--linkedin\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.youtube.com/hsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--youtube.svg\" alt=\"social-media--youtube\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"> <a href=\"https://www.instagram.com/lifeathsbc\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--instagram.svg\" alt=\"social-media--instagram\" loading=\"lazy\"></div>\n<div class=\"col-xs-2\"><a href=\"https://www.facebook.com/hsbccareers\" rel=\"noopener noreferrer\" data-lity=\"\">\n      <img class=\"footer__social__item__icon\" src=\"https://mycareer.hsbc.com/portal/88/images/social-media--facebook.svg\" alt=\"social-media--facebook\" loading=\"lazy\"></div>\n</div></div><div class=\"container\" style=\"padding-bottom:50px;\">\n<div class=\"col-xs-2\"></div></div>\n</footer>"
+   },
+   "custom_style": {
+    "css": ".apply .navbar { position: static; text-transform: capitalize !important} .custom-jd-container .custom-jd-field {width:33% !important; padding: 10px !important;}\n.custom-jd-container .custom-jd-field.custom-jd-field--stacked {width:100% !important;} .career-custom-navbar-items-container {margin-right: 1px !important;} .custom-navbar-item {margin-right: 20px !important;} .navbar img { height: 25px !important;} .refer .navbar img { height: 350px !important;} .nav-item a { color: #db0111 !important;}\n.ef-dropdown.language-dropdown  { color: #db0111 !important; font-size: 1.2rem !important}\n .join-tn-link, .custom-navbar-item {color: #000 !important; font-size: 1.2rem !important; position: relative; top: 10px;} .job-insights-sub-title, .get-matched-sub-title {text-transform:none !important;} .refer .user-name { color: #db0111 !important;} .fixed-top { background-color: #000 !important; }  .jumbotron h1{text-shadow: 1px 1px 4px #000, 0 0 15px #000;} .join-tn-link, .custom-navbar-item {color: #000 !important; position: relative; top: 10px;} .join-tn-link {color: #000 !important; font-weight:bold !important; } .candidate-login-link {color: #db0111 !important; font-weight:bold !important; }\n.get-matched-button:focus-visible{outline-color: #ffffff !important;box-shadow: 0 0 0 2px #ffffff !important;}\n .hero-image {height: 200px !important;}   /*card*/ .job-card-container{border-radius:0 !important;} .position-card .position-title{color: #000 !important} .search-results-main-container .position-cards-container .card-selected {     border: 1px solid #e5e6e7!important;     border-left: 8px solid #db0111!important;     /* box-shadow: 3px 7px 3px -6px #aaa; */ }  /*Buttons*/  .go-button{background-color: #db0111 !important; border-color: #fff !important; color: #fff !important; border-radius:0 !important; border-style: none;} .advanced-options-button{color: rgb(219,1,17) !important} .btn {border-radius:0 !important;} .btn-sm {border-radius:0 !important;} .btn:hover {border-color: #db0111 !important;}  .btn-secondary  {border-color: black !important; color:black !important; font-weight:100!important} .btn-secondary:hover  {border-color: black !important; color:black !important;}  .btn-sm btn-secondary pointer cancel-bt {border-color: #db0111 !important; } .job-cart-button, .add-to-job-cart-button, .upload-resume-button {color: #db0111 !important;} .personalization-bar{background-color: #db0111 !important;color:#ffffff !important } .personalization-bar:focus-visible {outline-color: #ffffff !important;} .job-cart-button:hover, .add-to-job-cart-button:hover {color: #db0111 !important;} .reset-filters {color: #db0111 !important;}  .position-facets .pillTitle {color: #DD1D21 !important;}  .btn-primary {background-color:#db0111  !important; } .btn-primary:hover {background-color: #db0111 !important; } .action-buttons .btn-sm.btn-secondary { border: 1px solid #2C8CC9 !important; } .accordion .accordion-section .arrow{color:white !important} .position-apply-button,.add-to-job-cart-button{ border-color: #db0111 !important; color: white !important} .position-apply-button:hover {background: #BA1110 !important; color: #ffffff !important; } .fa-share {color: #db0111;} .perk-icon{color: rgb(219,1,17) !important}  .position-count-message{color: #FFFFFF;} .profile-dropdown .dropdown-title {color: #db0111}.get-matched-button:focus-visible{outline-color: #ffffff !important;box-shadow: 0 0 0 2px #ffffff!important;}.upload-resume-modal .dropzone-container .btn {background-color: #db0111 !important;} .apply-form .btn-primary{background:#db0111!important;border-color: #db0111 !important; color:white !important} .perk .perk-description {padding-left: 20px !important; padding-right: 20px !important;} .related-blog .blog-title { color: #000; font-size: 15px !important; font-weight: 600 !important;}   /*FONTS */ .job-card-container .info-tag p {font-weight: 100!important; color: black !important;} .resume-name {color: black; } .link--chevron {     position: relative;     display: inline-block;     -moz-transition: transform 0.3s ease-in-out;     -webkit-transition: transform 0.3s ease-in-out;     -o-transition: transform 0.3s ease-in-out;     transition: transform 0.3s ease-in-out; } .data-privacy-link a {    color: #db0111!important;} .all-positions-header,.col-md-12.position-job-description-column ,.position-full-card .position-title, h2{     color: black; }  /*MOBILE*/ @media screen and (max-width: 992px) {     .custom-navbar-item {         font-size: 16px !important;     } .navbar img { height: 45px !important;} } @media screen and (max-width: 992px) {      .join-tn-link {         font-size: 16px !important;     } } @media screen and (max-width: 791px) {     .hamburger-menu-open {         z-index: 3 !important;     } .navbar img { height: 30px !important;} }"
+   }
+  },
+  "links": {
+   "videos": [
+    "https://www.youtube.com/embed/iDAg46ydxF4?si=WcKlYF5Qxk0QtL7E",
+    "https://www.youtube.com/embed/iLH-v7fGqH4?si=7q74c4NrZfvUcPNU",
+    "https://www.youtube.com/embed/6HD1sZJs9QM?si=hPtaGlDxoCd2-a4U",
+    "https://www.youtube.com/embed/7CFL7JGsiCA?si=04iwhK8RBFeaaqGk"
+   ],
+   "blogs": [
+    "https://www.hsbc.com/news-and-views/news/hsbc-news-archive/hsbc-global-investment-summit-focuses-on-world-shaping-trends",
+    "https://www.hsbc.com/news-and-views/news/hsbc-news-archive/our-inaugural-global-investment-summit",
+    "https://www.hsbc.com/news-and-views/news/hsbc-news-archive/our-record-breaking-life-insurance-policy"
+   ]
+  },
+  "mapConfig": {
+   "enabled": true,
+   "initByIpGeolocation": false,
+   "disableMapOnMobile": true
+  },
+  "prepopulateCurrentLocation": {
+   "mobile": false,
+   "other": false
+  },
+  "advancedSearchOptions": [
+   {
+    "key": "skills",
+    "name": "Skills"
+   },
+   {
+    "key": "businessArea",
+    "name": "Area of Interest",
+    "visible": false
+   },
+   {
+    "key": "department",
+    "name": "Department",
+    "visible": true
+   },
+   {
+    "key": "jobType",
+    "name": "Job Type"
+   },
+   {
+    "key": "workStyle",
+    "name": "Work Style"
+   },
+   {
+    "key": "brand",
+    "name": "Brand"
+   },
+   {
+    "key": "organization",
+    "name": "Organization"
+   },
+   {
+    "key": "seniority",
+    "name": "Experience Level"
+   },
+   {
+    "key": "locations",
+    "name": "Location"
+   },
+   {
+    "key": "recency",
+    "name": "Recency"
+   }
+  ],
+  "recommended_star_threshold": 4,
+  "hideFilters": false,
+  "defaultState": {
+   "pymww": false
+  },
+  "recaptcha_enabled": 1,
+  "companyName": "HSBC",
+  "showLoggedOutNotificationsPrivacyPolicy": true,
+  "hideEightfoldBranding": true,
+  "customJobDescEnhancedTableGate": true
+ },
+ "positions": [
+  {
+   "id": 563774612514807,
+   "name": "Stage Assistant sp\u00e9cialiste produits structur\u00e9s - Banque priv\u00e9e (f/m/d)",
+   "posting_name": "Stage Assistant sp\u00e9cialiste produits structur\u00e9s - Banque priv\u00e9e (f/m/d)",
+   "location": "PARIS, Paris, France",
+   "locations": [
+    "PARIS, Paris, France"
+   ],
+   "hot": 0,
+   "department": null,
+   "business_unit": "Intl Wealth & Premier Banking",
+   "t_update": 1793078217,
+   "t_create": 1792497297,
+   "ats_job_id": "64024",
+   "display_job_id": "64024",
+   "type": "ATS",
+   "id_locale": "64024-en",
+   "job_description": "Participer \u00e0 l'\u00e9laboration de l'offre de produits structur\u00e9s (cotations, appels d'offres, innovation produits) Pr\u00e9parer la documentation technique et commerciale Animer l'offre produits sur les march\u00e9s primaire et secondaire G\u00e9rer la base de donn\u00e9es et suivre le book de produits structur\u00e9s de la banque en fonction de l'\u00e9volution des sous-jacents (tomb\u00e9es de coupons, remboursements, gestion des risques) Accompagner la digitalisation de notre activit\u00e9 via notre nouvelle plateforme de gestion Produire les reportings internes et externes relatifs aux produits structur\u00e9s Bac +4/5 d'\u00e9cole de commerce ou universit\u00e9 avec cursus Finance Int\u00e9r\u00eat prononc\u00e9 pour la finance de march\u00e9 Excellent relationnel lui permettant de construire des relations de confiance avec ses interlocuteurs internes et externes Langues : fran\u00e7ais et anglais Informatique : Microsoft Office, Bloomberg Atout suppl\u00e9mentaire : Certification AMF",
+   "stars": 0.0,
+   "medallionProgram": null,
+   "location_flexibility": null,
+   "work_location_option": "onsite",
+   "canonicalPositionUrl": "https://portal.careers.hsbc.com/careers/job/563774612514807",
+   "isPrivate": false,
+   "latlongs": "48.8575475,2.3513765",
+   "custom_data": {
+    "location": "PARIS, Paris, France",
+    "brand": "HSBC",
+    "postedDate": null
+   }
+  },
+  {
+   "id": 563774612563469,
+   "name": "Stage - Recherche en Macro\u00e9conomie (f/m/d)",
+   "posting_name": "Stage - Recherche en Macro\u00e9conomie (f/m/d)",
+   "location": "PARIS, Paris, France",
+   "locations": [
+    "PARIS, Paris, France"
+   ],
+   "hot": 0,
+   "department": null,
+   "business_unit": "Corp & Inst Banking",
+   "t_update": 1793423826,
+   "t_create": 1793358809,
+   "ats_job_id": "65388",
+   "display_job_id": "65388",
+   "type": "ATS",
+   "id_locale": "65388-en",
+   "job_description": "R\u00e9alisation de travaux de recherche ou \u00e9conom\u00e9triques permettant de mieux appr\u00e9hender les \u00e9volutions conjoncturelles comme les mouvements de march\u00e9s, les indicateurs macro\u00e9conomiques et financiers ainsi que les th\u00e8mes d'actualit\u00e9 ; Pr\u00e9paration des pr\u00e9visions et les analyses des variables macro-\u00e9conomiques comme l'inflation ou le PIB et ses composantes, mais aussi, la production industrielle et les donn\u00e9es d'enqu\u00eates de conjoncture ; Participation aux \u00e9tudes sur des th\u00e8mes conjoncturels ou structurels donnant lieu \u00e0 publication par HSBC ; Tenue \u00e0 jour les bases de donn\u00e9es et les graphiques et proposition de nouveaux illustratifs d'une d\u00e9monstration. BAC+ 4/5 de formation universitaire en macro\u00e9conomie et/ou en \u00e9conom\u00e9trie, ENSAE ou ENSAI Capacit\u00e9 \u00e0 pr\u00e9senter simplement, en vue d'une publication, des vues macro\u00e9conomiques parfois complexes Capacit\u00e9 \u00e0 exploiter des s\u00e9ries statistiques sur des sites internet fran\u00e7ais, europ\u00e9ens ou internationaux Une ma\u00eetrise des outils informatiques Office est indispensable. L'utilisation d'un logiciel \u00e9conom\u00e9trique serait un atout, de m\u00eame que la connaissance de Datastream-Eikon Tr\u00e8s bonne ma\u00eetrise de l'anglais Grande autonomie, parfaite fiabilit\u00e9 et esprit d'initiative dans la r\u00e9alisation des travaux demand\u00e9s",
+   "stars": 0.0,
+   "medallionProgram": null,
+   "location_flexibility": null,
+   "work_location_option": "onsite",
+   "canonicalPositionUrl": "https://portal.careers.hsbc.com/careers/job/563774612563469",
+   "isPrivate": false,
+   "latlongs": "48.8575475,2.3513765",
+   "custom_data": {
+    "location": "PARIS, Paris, France",
+    "brand": "HSBC",
+    "postedDate": null
+   }
+  },
+  {
+   "id": 563774612563585,
+   "name": "Stage - FICC Quantitative Research (f/m/d)",
+   "posting_name": "Stage - FICC Quantitative Research (f/m/d)",
+   "location": "PARIS, Paris, France",
+   "locations": [
+    "PARIS, Paris, France"
+   ],
+   "hot": 0,
+   "department": null,
+   "business_unit": "Corp & Inst Banking",
+   "t_update": 1793423826,
+   "t_create": 1793360194,
+   "ats_job_id": "65393",
+   "display_job_id": "65393",
+   "type": "ATS",
+   "id_locale": "65393-en",
+   "job_description": "Revue de l'\u00e9tat de l'art sur la mod\u00e9lisation d'un cube de volatilit\u00e9 de swaptions dans son ensemble Compr\u00e9hension et manipulation du mod\u00e8le de machine learning impl\u00e9ment\u00e9 l'ann\u00e9e pr\u00e9c\u00e9dente pour la compl\u00e9tion de cube de volatilit\u00e9 de swaptions Enrichissement du mod\u00e8le existant avec de nouveaux composants (r\u00e9gimes de taux, fonction d'activation customis\u00e9e Backtest de l'extension du mod\u00e8le existant sur un portefeuille fictif de swaptions Analyse et diagnostique des r\u00e9sultats par repr\u00e9sentations graphiques BAC+5, fin de cycle d'\u00e9cole d'ing\u00e9nieur ou universitaire avec une specialisation en math\u00e9matiques appliqu\u00e9es \u00e0 la finance Bonne maitrise du langage orient\u00e9 objet (Python, C++) Bonnes connaissances en algorithmes d'apprentissage automatique Solides aptitudes en analyse quantitative et num\u00e9rique Curiosit\u00e9, autonomie, niveau d'anglais courant",
+   "stars": 0.0,
+   "medallionProgram": null,
+   "location_flexibility": null,
+   "work_location_option": "onsite",
+   "canonicalPositionUrl": "https://portal.careers.hsbc.com/careers/job/563774612563585",
+   "isPrivate": false,
+   "latlongs": "48.8575475,2.3513765",
+   "custom_data": {
+    "location": "PARIS, Paris, France",
+    "brand": "HSBC",
+    "postedDate": null
+   }
+  }
+ ],
+ "debug": {},
+ "count": 12,
+ "countFilterByMatchScore": null,
+ "location_user": [
+  "Paris",
+  "remote,France"
+ ],
+ "location_used": "Paris",
+ "locationInsights": null,
+ "showWizard": false,
+ "disableLocationSearchDropdown": false,
+ "pcsAutocompleteLocationEnabled": 0,
+ "recommended_star_threshold": 4,
+ "mocTitle": null,
+ "fuzzyResultsReturned": false,
+ "query": {
+  "query": "intern",
+  "location": "Paris",
+  "department": [],
+  "skill": [],
+  "seniority": [],
+  "pid": "",
+  "skills": [],
+  "businessArea": [],
+  "jobType": [],
+  "workStyle": [],
+  "brand": [],
+  "locations": []
+ },
+ "userTitles": [],
+ "isThinProfile": false,
+ "veteranProgramDetails": [],
+ "enableTargetedResume": false,
+ "jobCardConfig": {
+  "enabled": true,
+  "display_config": {
+   "title": "Name",
+   "show_distance": false,
+   "show_apply_btn": false,
+   "show_job_cart_btn": false,
+   "fields": [
+    {
+     "data": "location",
+     "icon": "mdiMapMarker"
+    },
+    {
+     "data": "department",
+     "icon": "mdiBriefcaseOutline"
+    },
+    {
+     "data": "custom_data.brand",
+     "icon": "mdiOfficeBuildingOutline"
+    },
+    {
+     "data": "custom_data.postedDate",
+     "icon": "mdiCalendarAdd"
+    }
+   ]
+  },
+  "data_config": {
+   "fields": [
+    "location",
+    "brand",
+    "postedDate"
+   ],
+   "fields_config": {
+    "location": {
+     "field_name": "locations"
+    },
+    "brand": {
+     "field_name": "efcustom_text_cust_brand"
+    },
+    "postedDate": {
+     "field_name": "efcustom_text_external_posting_start_date"
+    }
+   }
+  }
+ },
+ "facetDisplaySort": {
+  "skills": "alpha_asc",
+  "businessArea": "alpha_asc",
+  "jobType": "alpha_asc",
+  "workStyle": "alpha_asc",
+  "brand": "alpha_asc",
+  "seniority": "alpha_asc",
+  "locations": "alpha_asc",
+  "department": "alpha_asc",
+  "latlong": "count_desc"
+ },
+ "facets": {
+  "skills": {
+   "Anglais": 36,
+   "Atout Suppl\u00e9mentaire : Certification AMF": 10,
+   "Bloomberg": 10,
+   "Capacit\u00e9 \u00e0 Exploiter Des S\u00e9ries Statistiques Sur Des Sites Internet Fran\u00e7ais, Europ\u00e9ens OU Internationaux": 9,
+   "Capacit\u00e9 \u00e0 Pr\u00e9senter Simplement, en Vue D\u2019une Publication, Des Vues Macro\u00e9conomiques PARFOIS Complexes": 9,
+   "Curiosit\u00e9": 17,
+   "Economics": 11,
+   "Excellent Relationnel": 10,
+   "Fran\u00e7ais": 20,
+   "French": 12,
+   "Grande Autonomie": 9,
+   "Int\u00e9r\u00eat Prononc\u00e9 Pour la Finance de March\u00e9": 10,
+   "Microsoft Excel": 12,
+   "Microsoft Office": 13,
+   "Python": 15,
+   "Reporting": 11,
+   "Rigueur": 12,
+   "Teamwork": 11,
+   "UNE Ma\u00eetrise Des Outils Informatiques Office Est Indispensable": 9,
+   "VBA": 11
+  },
+  "businessArea": {
+   "cib - gts": 1,
+   "cib - mss": 7,
+   "cib coo": 2,
+   "internal audit": 1,
+   "wealth & premier solutions": 1
+  },
+  "jobType": {
+   "fixed term - full time": 10,
+   "full time": 2
+  },
+  "workStyle": {
+   "hybrid or home worker": 1,
+   "hybrid worker": 1,
+   "office worker": 10
+  },
+  "brand": {
+   "hsbc": 12
+  },
+  "seniority": {
+   "Entry": 6,
+   "Mid/Senior": 5
+  },
+  "locations": {
+   "Courbevoie, \u00cele-de-France, France": 1,
+   "Paris, IDF, France": 11,
+   "Remote": 999999
+  },
+  "department": {},
+  "latlong": {
+   "48.8575475,2.3513765": 11,
+   "48.900552,2.25929": 1
+  }
+ },
+ "locationRadiusConfig": {
+  "showLocationRadius": true,
+  "locationRadiusType": "km"
+ },
+ "isSubQuery": true
+}

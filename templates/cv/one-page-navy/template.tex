@@ -1,0 +1,45 @@
+% One-page navy CV template. Compile with lualatex (see TEMPLATE.md).
+% onepage.sty must sit next to this file (copy it into cv/ when building a CV there).
+\documentclass[10pt]{article}
+\usepackage{onepage}
+\hypersetup{pdftitle={[YOUR-NAME] - CV}}
+
+\begin{document}
+
+\cvheader{[YOUR-NAME-UPPERCASE]}%
+{[YOUR-EMAIL]\sep [YOUR-PHONE]\sep \href{[YOUR-LINKEDIN-URL]}{[YOUR-LINKEDIN-SHORT]}\sep [YOUR-CITY], [YOUR-COUNTRY-CODE]}%
+{[ONE-OR-TWO-LINE-TAGLINE-TAILORED-TO-THE-ROLE]}
+
+\cvsection{Education}
+\cventry{[INSTITUTION]}{}{[DEGREE]}{[Mon YYYY - Mon YYYY]}
+{\fontsize{9.5}{11}\selectfont\itshape [OPTIONAL-ONE-LINE-NOTE]}\par
+
+\cvsection{Professional Experience}
+\cventry{[COMPANY-UPPERCASE]}{, [City, Country]}{[Job Title]}{[Mon YYYY - Mon YYYY]}
+\begin{cvbullets}
+  \item {[Achievement with \textbf{key figure}]}
+  \item {[Achievement]}
+\end{cvbullets}
+
+\cvsection{Skills}
+\skill{[Category]}{[comma-separated skills]}
+\skill{Languages}{[Language (Level), ...]}
+
+\cvsection{Leadership \& Positions of Responsibility}
+\cventry{[Organisation]}{}{[Role]}{[Mon YYYY - Present]}
+\begin{cvbullets}
+  \item {[Achievement]}
+\end{cvbullets}
+
+\cvsection{Research Projects}
+\cvsub{[Project title]}
+\begin{cvbullets}
+  \item {[What you did and the result]}
+\end{cvbullets}
+
+\cvsection{Achievements}
+\begin{cvbullets}
+  \item {[Achievement]}
+\end{cvbullets}
+
+\end{document}

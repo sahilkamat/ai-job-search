@@ -32,6 +32,22 @@
   <a href="SETUP.md"><b>Setup guide</b></a>
 </p>
 
+## About this version
+
+This is my customised version of [ai-job-search](https://github.com/ai-job-search-dev/ai-job-search), the open-source framework created by **Mads Lorentzen** and its contributors. The core workflow is theirs, taken from the November 2026 version. I made these additions for my own search for finance and quant internships:
+
+| Addition | What it does |
+|---|---|
+| [`/interview-guide`](.claude/commands/interview-guide.md) | Teaches the subject behind a posting: every task explained from first principles, with worked examples, a study plan and a quiz |
+| [`/mock-interview`](.claude/commands/mock-interview.md) | Runs a full interview in role, then scores each answer and tracks progress. Goes further than the short roleplay in the original `/interview` |
+| [`/follow-up`](.claude/commands/follow-up.md) | Lists every follow-up due, to employers, interviewers and contacts, and drafts each one. Builds on the original `/outcome followup` |
+| [`/referral-outreach`](.claude/skills/referral-outreach/SKILL.md) | Drafts question-led emails to people on the hiring team after you apply |
+| [`/cold-email`](.claude/commands/cold-email.md) | Finds people on public pages, works out their likely work address, drafts a personal email to each and sends only what you approve |
+| [`careers-search`](.agents/skills/careers-search/SKILL.md) | Searches 20 banks, asset managers and trading firms on their own careers sites |
+| [`one-page-navy`](templates/cv/one-page-navy/TEMPLATE.md) | An optional one-page CV template for LuaLaTeX |
+
+Everything below is the original README, written by Mads in the first person.
+
 > [!NOTE]
 > This is an independent open-source project and is not affiliated with, endorsed by, sponsored by, or maintained by Anthropic. Anthropic and Claude Code are referenced only to describe the toolchain this workflow uses.
 >

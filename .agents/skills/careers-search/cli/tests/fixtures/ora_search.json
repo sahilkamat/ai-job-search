@@ -1,0 +1,165 @@
+{
+ "items": [
+  {
+   "SearchId": 1,
+   "Keyword": "stage",
+   "CorrectedKeyword": null,
+   "UseExactKeywordFlag": false,
+   "SuggestedKeyword": null,
+   "ExecuteSpellCheckFlag": true,
+   "Location": null,
+   "LocationId": null,
+   "Radius": 0,
+   "RadiusUnit": "MI",
+   "SelectedTitlesFacet": null,
+   "SelectedCategoriesFacet": null,
+   "SelectedPostingDatesFacet": null,
+   "SelectedLocationsFacet": null,
+   "LastSelectedFacet": null,
+   "Facets": "TITLES;LOCATIONS;LOCATION_LEVEL1;LOCATION_LEVEL2;LOCATION_LEVEL3;CATEGORIES;POSTING_DATES;WORK_LOCATIONS;FLEX_FIELDS;ORGANIZATIONS;WORKPLACE_TYPES",
+   "Offset": 0,
+   "Limit": 3,
+   "SortBy": "POSTING_DATES_DESC",
+   "TotalJobsCount": 1,
+   "Latitude": null,
+   "Longitude": null,
+   "SiteNumber": "CX",
+   "JobFamilyId": null,
+   "PostingStartDate": null,
+   "PostingEndDate": null,
+   "SelectedWorkLocationsFacet": null,
+   "RequisitionId": null,
+   "CandidateNumber": null,
+   "WorkLocationZipCode": null,
+   "WorkLocationCountryCode": null,
+   "SelectedFlexFieldsFacets": null,
+   "OrganizationId": null,
+   "SelectedOrganizationsFacet": null,
+   "UserTargetFacetName": null,
+   "UserTargetFacetInputTerm": null,
+   "HotJobFlag": null,
+   "WorkplaceType": null,
+   "SelectedWorkplaceTypesFacet": null,
+   "BotQRShortCode": null,
+   "requisitionList": [
+    {
+     "Id": "67",
+     "Title": "Gestionnaire Middle Office Optimized Finance (H/F) - CDD 1 mois",
+     "PostedDate": "2020-10-06",
+     "PostingEndDate": null,
+     "Language": "US",
+     "PrimaryLocationCountry": "FR",
+     "GeographyId": 300000288741128,
+     "HotJobFlag": false,
+     "WorkplaceTypeCode": null,
+     "JobFamily": null,
+     "JobFunction": null,
+     "WorkerType": null,
+     "ContractType": null,
+     "ManagerLevel": null,
+     "JobSchedule": null,
+     "JobShift": null,
+     "JobType": null,
+     "StudyLevel": null,
+     "DomesticTravelRequired": null,
+     "InternationalTravelRequired": null,
+     "WorkDurationYears": null,
+     "WorkDurationMonths": null,
+     "WorkHours": null,
+     "WorkDays": null,
+     "LegalEmployer": null,
+     "BusinessUnit": null,
+     "Department": null,
+     "Organization": null,
+     "BusinessUnitId": 300000001780021,
+     "LegalEmployerId": 300000001819076,
+     "OrganizationId": 300000002278331,
+     "MediaThumbURL": null,
+     "ShortDescriptionStr": "Vous & Beyond...\nTitulaire d\u2019une formation sup\u00e9rieure de niveau Master 2, \u00e9cole de commerce\u2026, vous avez effectu\u00e9 un stage pertinent et/ou une premi\u00e8re exp\u00e9rience r\u00e9ussie dans le domaine des financements structur\u00e9s et/ou du middle office financements.\n\nDans ce cadre, vous savez traiter de sujets relatifs aux cr\u00e9dits syndiqu\u00e9s, analyser des documentations contractuelles en fran\u00e7ais ou en anglais, ainsi que des montages financiers sp\u00e9cialis\u00e9s.\n\nVous b\u00e9n\u00e9ficiez \u00e9galement d'une sensibilit\u00e9 aux enjeux commerciaux et d\u2019un bon relationnel.\n\nUn anglais courant (\u00e9crit et oral) est n\u00e9cessaire, comme la connaissance des outils bureautiques (Word, PowerPoint) et financiers (Excel, id\u00e9alement VBA), ainsi que la capacit\u00e9 \u00e0 s'adapter aux outils sp\u00e9cifiques du middle office.\n\nOrganisation, fiabilit\u00e9 et rigueur sont des atouts pour r\u00e9ussir dans la fonction, au m\u00eame titre que le sens de la communication et du travail en \u00e9quipe.\n\nSituation g\u00e9ographique : 5 Avenue de la Libert\u00e9, 94220 Charenton-le-Pont\n\n",
+     "PrimaryLocation": "Paris, France",
+     "Distance": 1601942400000.0,
+     "TrendingFlag": true,
+     "BeFirstToApplyFlag": false,
+     "Relevancy": 2.7858638763427734,
+     "WorkplaceType": "",
+     "ExternalQualificationsStr": null,
+     "ExternalResponsibilitiesStr": null,
+     "secondaryLocations": []
+    }
+   ],
+   "categoriesFacet": [
+    {
+     "Id": 300000001867594,
+     "Name": "MIDDLE OFFICE",
+     "TotalCount": 1
+    }
+   ],
+   "locationsFacet": [
+    {
+     "Id": 300000000302864,
+     "Name": "France",
+     "TotalCount": 1
+    },
+    {
+     "Id": 300000288741128,
+     "Name": "Paris, France",
+     "TotalCount": 1
+    }
+   ],
+   "postingDatesFacet": [
+    {
+     "Id": 31,
+     "Name": "Greater than 30 days",
+     "TotalCount": 1
+    }
+   ],
+   "titlesFacet": [],
+   "workLocationsFacet": [
+    {
+     "Id": 300000001851933,
+     "Name": "Charenton - Libert\u00e9 2",
+     "TotalCount": 1
+    }
+   ],
+   "flexFieldsFacet": [],
+   "organizationsFacet": [
+    {
+     "Id": 300000002278331,
+     "Name": "012718_TF-CRM & Digital Solutions",
+     "TotalCount": 1
+    }
+   ],
+   "workplaceTypesFacet": [
+    {
+     "Id": "ORA_ON_SITE",
+     "Name": "On-site",
+     "TotalCount": 1
+    }
+   ]
+  }
+ ],
+ "count": 1,
+ "hasMore": false,
+ "limit": 200,
+ "offset": 0,
+ "links": [
+  {
+   "rel": "self",
+   "href": "https://ekez.fa.em2.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEJobRequisitions",
+   "name": "recruitingCEJobRequisitions",
+   "kind": "collection"
+  },
+  {
+   "rel": "action",
+   "href": "https://ekez.fa.em2.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEJobRequisitions/action/getRequisitionsLocationCoordinates",
+   "name": "getRequisitionsLocationCoordinates",
+   "kind": "other"
+  },
+  {
+   "rel": "action",
+   "href": "https://ekez.fa.em2.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEJobRequisitions/action/getRequisitionDetailsForMap",
+   "name": "getRequisitionDetailsForMap",
+   "kind": "other"
+  }
+ ]
+}

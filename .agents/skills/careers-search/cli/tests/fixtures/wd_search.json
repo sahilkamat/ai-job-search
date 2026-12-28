@@ -1,0 +1,396 @@
+{
+ "total": 123,
+ "jobPostings": [
+  {
+   "title": "Banking, Corporate Banking, Placement Analyst Internship, Paris, France 2026",
+   "externalPath": "/job/Paris--France/Banking--Corporate-Banking--Placement-Analyst-Internship--Paris--France-2026_25908794",
+   "locationsText": "Paris  France",
+   "postedOn": "Posted 30+ Days Ago",
+   "bulletFields": [
+    "25908794"
+   ]
+  },
+  {
+   "title": "Banking, Corporate Banking, Placement Analyst Internship, Paris - France 2027",
+   "externalPath": "/job/Paris--France/Banking--Corporate-Banking--Placement-Analyst-Internship--Paris---France-2027_26992458",
+   "locationsText": "Paris  France",
+   "postedOn": "Posted 30+ Days Ago",
+   "bulletFields": [
+    "26992458"
+   ]
+  },
+  {
+   "title": "Markets \u2013 Sales and Trading, Off-Cycle Internship, Paris \u2013 France, 2027",
+   "externalPath": "/job/Paris--France/Markets---Sales-and-Trading--Off-Cycle-Internship--Paris---France--2027_26992518",
+   "locationsText": "Paris  France",
+   "postedOn": "Posted 30+ Days Ago",
+   "bulletFields": [
+    "26992518"
+   ]
+  }
+ ],
+ "facets": [
+  {
+   "facetParameter": "Country_and_Jurisdiction",
+   "descriptor": "Country and Jurisdiction",
+   "values": [
+    {
+     "descriptor": "United States of America",
+     "id": "bc33aa3152ec42d4995f4791a106ed09",
+     "count": 40
+    },
+    {
+     "descriptor": "United Kingdom",
+     "id": "29247e57dbaf46fb855b224e03170bc7",
+     "count": 12
+    },
+    {
+     "descriptor": "Hong Kong",
+     "id": "d4afdeb461d446e4babd204bd102dba8",
+     "count": 11
+    },
+    {
+     "descriptor": "India",
+     "id": "c4f78be1a8f14da0ab49ce1162348a5e",
+     "count": 11
+    },
+    {
+     "descriptor": "Philippines",
+     "id": "e56f1daf83e04bacae794ba5c5593560",
+     "count": 10
+    },
+    {
+     "descriptor": "France",
+     "id": "54c5b6971ffb4bf0b116fe7651ec789a",
+     "count": 9
+    },
+    {
+     "descriptor": "Singapore",
+     "id": "80938777cac5440fab50d729f9634969",
+     "count": 8
+    },
+    {
+     "descriptor": "Canada",
+     "id": "a30a87ed25634629aa6c3958aa2b91ea",
+     "count": 8
+    },
+    {
+     "descriptor": "Mexico",
+     "id": "e2adff9272454660ac4fdb56fc70bb51",
+     "count": 4
+    },
+    {
+     "descriptor": "Colombia",
+     "id": "e8106cd6a3534f2dba6fdee2d41db89d",
+     "count": 2
+    },
+    {
+     "descriptor": "Brazil",
+     "id": "1a29bb1357b240ab99a2fa755cc87c0e",
+     "count": 2
+    },
+    {
+     "descriptor": "Australia",
+     "id": "d903bb3fedad45039383f6de334ad4db",
+     "count": 2
+    },
+    {
+     "descriptor": "United Arab Emirates",
+     "id": "7b4fa1f369bd4604ba3692682fcbe345",
+     "count": 1
+    },
+    {
+     "descriptor": "Argentina",
+     "id": "e42ad5eac46d4cc9b367ceaef42577c5",
+     "count": 1
+    },
+    {
+     "descriptor": "Hungary",
+     "id": "9db257f5937e4421b2fac64eec6832f8",
+     "count": 1
+    },
+    {
+     "descriptor": "Ireland",
+     "id": "04a05835925f45b3a59406a2a6b72c8a",
+     "count": 1
+    },
+    {
+     "descriptor": "Poland",
+     "id": "131d5ac7e3ee4d7b962bdc96e498e412",
+     "count": 1
+    },
+    {
+     "descriptor": "Korea, Republic of",
+     "id": "7a5a2aadf9d34086a2bfbfd408bc28da",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "facetParameter": "State_or_Province",
+   "descriptor": "State or Province",
+   "values": [
+    {
+     "descriptor": "New York",
+     "id": "9819bf0148e54f89adb255aa7bead635",
+     "count": 18
+    },
+    {
+     "descriptor": "Texas",
+     "id": "fc77e3a1ab36487f9646d14f7242dd77",
+     "count": 14
+    },
+    {
+     "descriptor": "Florida",
+     "id": "9c1a239b35bd4598856e5393b249b8a1",
+     "count": 13
+    },
+    {
+     "descriptor": "Ontario",
+     "id": "218a720b28a74c67b5c6d42c00bdadfa",
+     "count": 8
+    },
+    {
+     "descriptor": "Mah\u0101r\u0101shtra",
+     "id": "a3c37012f51642f4a7b3dafc8ac37801",
+     "count": 6
+    },
+    {
+     "descriptor": "Tamil N\u0101du",
+     "id": "058a7c64f4a043ad9dc148854028f375",
+     "count": 4
+    },
+    {
+     "descriptor": "North Carolina",
+     "id": "1486a0a4a8464c3b9ec482d4038deb99",
+     "count": 4
+    },
+    {
+     "descriptor": "Distrito Federal",
+     "id": "94732184ab0c413c9c7ab98e55ad7f30",
+     "count": 3
+    },
+    {
+     "descriptor": "Delaware",
+     "id": "18b4cf9ddb4e4542a39614cb55b4dde7",
+     "count": 3
+    },
+    {
+     "descriptor": "New South Wales",
+     "id": "c7cff0e46d864ae49ef40b4ba71e7e5c",
+     "count": 2
+    },
+    {
+     "descriptor": "S\u00e3o Paulo",
+     "id": "6177762425c54ca8aa31aac74fb08fad",
+     "count": 2
+    },
+    {
+     "descriptor": "California",
+     "id": "ec3d210e4240442e99a28fa70419aec5",
+     "count": 2
+    },
+    {
+     "descriptor": "New Jersey",
+     "id": "9b56fe16bdf74b2cbad8b644cdf6015a",
+     "count": 1
+    },
+    {
+     "descriptor": "Missouri",
+     "id": "790e3c3ddfaa4123905237a05f1df9e9",
+     "count": 1
+    },
+    {
+     "descriptor": "Massachusetts",
+     "id": "c66d738416b74fb180376cf59cc7ec8f",
+     "count": 1
+    },
+    {
+     "descriptor": "Jalisco",
+     "id": "34e05bc8deff49e2ba1f7365c5a59b8b",
+     "count": 1
+    },
+    {
+     "descriptor": "Illinois",
+     "id": "d8bb292ed9fe44a2899a990ad569538c",
+     "count": 1
+    },
+    {
+     "descriptor": "Dubai",
+     "id": "1db225a7cdc64df8b1dda64a09ec71f0",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "facetParameter": "jobFamilyGroup",
+   "descriptor": "Job Category",
+   "values": [
+    {
+     "descriptor": "Technology",
+     "id": "e32326e1708d01575bddff0c120102c1",
+     "count": 28
+    },
+    {
+     "descriptor": "Institutional Banking",
+     "id": "e32326e1708d01bfd6aaf70c1201e2c0",
+     "count": 17
+    },
+    {
+     "descriptor": "Business Strategy, Management & Administration",
+     "id": "e32326e1708d0170d173fa0c1201eec0",
+     "count": 9
+    },
+    {
+     "descriptor": "Finance",
+     "id": "e32326e1708d015f865ff60c1201dcc0",
+     "count": 9
+    },
+    {
+     "descriptor": "Product Management and Development",
+     "id": "e32326e1708d01ae8f26fe0c1201fcc0",
+     "count": 8
+    },
+    {
+     "descriptor": "Institutional Sales",
+     "id": "e32326e1708d015dae15f80c1201e4c0",
+     "count": 8
+    },
+    {
+     "descriptor": "Risk Management",
+     "id": "e32326e1708d0165cf20ff0c120100c1",
+     "count": 7
+    },
+    {
+     "descriptor": "Internal Audit",
+     "id": "e32326e1708d019fa01aed0c1201d8c0",
+     "count": 7
+    },
+    {
+     "descriptor": "Operations - Services",
+     "id": "e32326e1708d0100cfe0fb0c1201f4c0",
+     "count": 5
+    },
+    {
+     "descriptor": "Controls Governance & Oversight",
+     "id": "8782a4413ca01001f7121f8d72da0000",
+     "count": 3
+    },
+    {
+     "descriptor": "Corporate Services",
+     "id": "e32326e1708d01de1522040d120112c1",
+     "count": 3
+    },
+    {
+     "descriptor": "Consumer Sales",
+     "id": "e32326e1708d018c449b030d120110c1",
+     "count": 3
+    },
+    {
+     "descriptor": "Operations - Core",
+     "id": "e32326e1708d01ba1d0bfb0c1201f0c0",
+     "count": 3
+    },
+    {
+     "descriptor": "Compliance",
+     "id": "e32326e1708d014d4015030d12010ec1",
+     "count": 2
+    },
+    {
+     "descriptor": "Communications and External Relations",
+     "id": "e32326e1708d0128dee2010d12010ac1",
+     "count": 2
+    },
+    {
+     "descriptor": "Institutional Trading",
+     "id": "e32326e1708d0170affb000d120106c1",
+     "count": 2
+    },
+    {
+     "descriptor": "Management Development Programs",
+     "id": "e32326e1708d01eb680bf90c1201e8c0",
+     "count": 2
+    },
+    {
+     "descriptor": "Commercial and Business Sales",
+     "id": "e32326e1708d013f6e60020d12010cc1",
+     "count": 1
+    },
+    {
+     "descriptor": "Project and Program Management",
+     "id": "e32326e1708d019ce585000d120104c1",
+     "count": 1
+    },
+    {
+     "descriptor": "Operations - Management Operations",
+     "id": "e32326e1708d0113e276fb0c1201f2c0",
+     "count": 1
+    },
+    {
+     "descriptor": "Human Resources",
+     "id": "e32326e1708d01b6a3def60c1201dec0",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "facetParameter": "workerSubType",
+   "descriptor": "Job Type",
+   "values": [
+    {
+     "descriptor": "Regular",
+     "id": "e32326e1708d01289a50257249019cdd",
+     "count": 108
+    },
+    {
+     "descriptor": "Apprentice",
+     "id": "e32326e1708d0198ff5d26724901a2dd",
+     "count": 13
+    },
+    {
+     "descriptor": "Intern (Paid)",
+     "id": "e32326e1708d01c9aa33257249019bdd",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "facetParameter": "timeType",
+   "descriptor": "Time Type",
+   "values": [
+    {
+     "descriptor": "Full time",
+     "id": "433d62ef252a012ff4abc7206a0f8000",
+     "count": 118
+    },
+    {
+     "descriptor": "Part time",
+     "id": "433d62ef252a014cfd8ac7206a0f7f00",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "facetParameter": "locationMainGroup",
+   "values": [
+    {
+     "facetParameter": "locations",
+     "descriptor": "Locations",
+     "values": [
+      {
+       "descriptor": "London  United Kingdom",
+       "id": "6669335a15de01f2d0dea42161002b86",
+       "count": 2
+      },
+      {
+       "descriptor": "Paris  France",
+       "id": "6669335a15de0103724f712461005692",
+       "count": 9
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "userAuthenticated": false
+}

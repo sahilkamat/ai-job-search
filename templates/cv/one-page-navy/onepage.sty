@@ -1,0 +1,54 @@
+% onepage.sty - one-page navy CV layout (one-column, ATS-safe)
+% Engine: lualatex (fontspec). Font: Carlito (metric-compatible with Calibri).
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{onepage}
+\RequirePackage[a4paper,left=12.7mm,right=12.7mm,top=6mm,bottom=5mm]{geometry}
+\RequirePackage{fontspec}
+\setmainfont{Carlito}
+\RequirePackage{xcolor}
+\definecolor{navy}{HTML}{1F3A5F}
+\RequirePackage{enumitem}
+\RequirePackage[hidelinks]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\linespread{0.98}
+% No hyphenation (matches the Word original); stretch spacing instead.
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=3em
+
+% Body text 10pt (Word: 9.5-10.5pt)
+\renewcommand{\normalsize}{\fontsize{10}{11.6}\selectfont}
+\normalsize
+
+% ---- Header ----
+% \cvheader{NAME}{contact line}{tagline}
+\newcommand{\cvheader}[3]{%
+  \begin{center}
+  {\fontsize{21}{24}\selectfont\bfseries\color{navy}#1}\\[1pt]
+  {\color{navy}#2}\\[1pt]
+  {\itshape\color{navy}#3}
+  \end{center}\vspace{-6pt}}
+\newcommand{\sep}{\enspace|\enspace}
+
+% ---- Section heading: navy bold caps + rule ----
+\newcommand{\cvsection}[1]{%
+  \vspace{4pt}{\fontsize{11}{13}\selectfont\bfseries\color{navy}\MakeUppercase{#1}}\\[-7pt]
+  {\color{navy}\rule{\linewidth}{0.6pt}}\par\vspace{-1pt}}
+
+% ---- Entry: \cventry{Organisation}{, Location (may be empty)}{Role}{Dates} ----
+\newcommand{\cventry}[4]{%
+  \vspace{1.5pt}{\fontsize{10.5}{12.5}\selectfont\textbf{#1}#2\enspace{\color{navy}|\enspace\itshape #3}%
+  \hfill{\color{navy}\bfseries #4}}\par}
+
+% ---- Plain heading without role (projects) ----
+\newcommand{\cvsub}[1]{\vspace{1.5pt}{\fontsize{10.5}{12.5}\selectfont\textbf{#1}}\par}
+
+% ---- Bullets ----
+\newenvironment{cvbullets}{%
+  \begin{itemize}[leftmargin=12pt,labelsep=4pt,itemsep=0pt,parsep=0pt,topsep=0pt,partopsep=0pt,label=\textbullet]%
+  \fontsize{9.5}{11}\selectfont}{\end{itemize}}
+
+% ---- Skills line: \skill{Label}{items} ----
+\newcommand{\skill}[2]{{\fontsize{9.5}{11}\selectfont\textbf{#1:} #2}\par}
